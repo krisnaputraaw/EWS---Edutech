@@ -1,8 +1,8 @@
-# Proyek Akhir: Menyelesaikan Permasalahan Jaya Jaya Institut
+# Proyek Akhir: Menyelesaikan Permasalahan Edutech University
 
 ## Business Understanding
 
-Jaya Jaya Institut adalah sebuah institusi pendidikan tinggi yang telah beroperasi sejak tahun 2000. Meskipun memiliki reputasi yang baik, institusi ini menghadapi tantangan besar terkait tingginya angka mahasiswa yang putus kuliah (_dropout_). Tingkat _dropout_ yang tinggi tidak hanya berdampak negatif pada keberhasilan akademik mahasiswa, tetapi juga merugikan institusi dari segi reputasi dan stabilitas finansial. Oleh karena itu, manajemen membutuhkan solusi berbasis data untuk mengidentifikasi mahasiswa yang berisiko _dropout_ sedini mungkin agar intervensi yang tepat dapat dilakukan.
+Edutech University adalah sebuah institusi pendidikan tinggi yang telah beroperasi sejak tahun 2000. Meskipun memiliki reputasi yang baik, institusi ini menghadapi tantangan besar terkait tingginya angka mahasiswa yang putus kuliah (_dropout_). Tingkat _dropout_ yang tinggi tidak hanya berdampak negatif pada keberhasilan akademik mahasiswa, tetapi juga merugikan institusi dari segi reputasi dan stabilitas finansial. Oleh karena itu, manajemen membutuhkan solusi berbasis data untuk mengidentifikasi mahasiswa yang berisiko _dropout_ sedini mungkin agar intervensi yang tepat dapat dilakukan.
 
 ### Permasalahan Bisnis
 
@@ -19,7 +19,7 @@ Jaya Jaya Institut adalah sebuah institusi pendidikan tinggi yang telah beropera
 
 ### Persiapan
 
-Sumber data: Dataset historis pendaftaran dan performa akademik mahasiswa Jaya Jaya Institut (berformat CSV).(https://github.com/dicodingacademy/dicoding_dataset/blob/main/students_performance/README.md)
+Sumber data: Dataset historis pendaftaran dan performa akademik mahasiswa Edutech University (berformat CSV).(https://github.com/dicodingacademy/dicoding_dataset/blob/main/students_performance/README.md)
 
 **Setup Environment:**
 Sangat disarankan untuk menggunakan _virtual environment_ agar dependensi proyek tidak bentrok dengan proyek Python lainnya.
@@ -60,7 +60,7 @@ Fitur utama meliputi:
 - **Academic Performance Tracker:** Membandingkan rasio SKS yang diambil versus SKS yang lulus pada semester 1 untuk mendeteksi kesulitan belajar lebih awal.
 - **Interactive Filters:** Dilengkapi dengan filter interaktif yang terhubung ke seluruh metrik untuk memungkinkan analisis _drill-down_ secara mendalam.
 
-**Tautan Akses Dashboard Tableau:** [EWS - Jaya Jaya Institut Dashboard](https://public.tableau.com/views/EWS-JayaJayaInstritut/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+**Tautan Akses Dashboard Tableau:** [EWS - Universitas Edutech Dashboard](https://public.tableau.com/views/EWS-Edutech/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ## Menjalankan Sistem Machine Learning
 
@@ -78,7 +78,7 @@ Berdasarkan proses analisis data dan pemodelan yang telah dilakukan, dapat ditar
 
 ### Rekomendasi Action Items
 
-Berdasarkan _insight_ tersebut, berikut adalah beberapa rekomendasi strategis (_action items_) bagi Jaya Jaya Institut:
+Berdasarkan _insight_ tersebut, berikut adalah beberapa rekomendasi strategis (_action items_) bagi Edutech University:
 
 - **Menerapkan Intervensi Finansial Khusus:** Membuka jalur komunikasi khusus dan menawarkan program restrukturisasi pembayaran atau skema cicilan bagi mahasiswa yang terdeteksi memiliki hutang di luar uang kuliah pada awal semester.
 - **Optimalisasi Program Beasiswa:** Memperluas kuota beasiswa atau bantuan keringanan biaya, dengan memprioritaskan mahasiswa yang memiliki nilai masuk (_admission grade_) tinggi namun berada dalam kelompok rentan finansial.
